@@ -1,0 +1,21 @@
+node_modules/
+venv/
+__pycache__/
+.env
+*.zip
+dist/
+build/
+
+# ML files
+*.pt
+*.onnx
+*.pkl
+*.safetensors
+
+# Images & data
+*.jpg
+*.png
+*.db
+
+backend/dataset/
+backend/yolo_capture/

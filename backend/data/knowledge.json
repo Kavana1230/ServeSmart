@@ -1,0 +1,14 @@
+{
+  "rice": {
+    "cause": "Large portion size",
+    "action": "Reduce serving quantity by 10%"
+  },
+  "burger": {
+    "cause": "Cold food on delivery",
+    "action": "Improve holding temperature"
+  },
+  "fried_rice": {
+    "cause": "Overproduction",
+    "action": "Forecast demand using past trends"
+  }
+}
